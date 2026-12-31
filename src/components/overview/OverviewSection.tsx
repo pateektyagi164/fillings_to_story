@@ -54,7 +54,7 @@ function buildDynamicHeadline(
       ? ` and ${audit.suspectedUnitMismatches.length} suspected unit mismatch`
       : '';
 
-  return `${incClause}, revenue moved from ${revStart} (FY ${firstReported.financialYear}) to ${revEnd} (FY ${latestReported.financialYear}) with ${profitVerb} ${profitEnd}${spanStart && spanEnd ? ` across FY ${spanStart}–${spanEnd}` : ''}${gapClause}${mismatchClause}.`;
+  return `${incClause}, revenue moved from ${revStart} (FY ${firstReported.financialYear}) to ${revEnd} (FY ${latestReported.financialYear}), with ${profitVerb} ${profitEnd} in FY ${latestReported.financialYear}${spanStart && spanEnd ? ` (coverage: FY ${spanStart}–${spanEnd}` : ''}${gapClause}${mismatchClause}${spanStart && spanEnd ? ')' : ''}.`;
 }
 
 export function OverviewSection({
