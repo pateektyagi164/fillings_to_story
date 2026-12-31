@@ -1,0 +1,53 @@
+/*
+ * Clean A4 @media print report rules for FileSure Company Story.
+ */
+
+@page {
+  size: A4 portrait;
+  margin: 14mm 12mm;
+}
+
+@media print {
+  html,
+  body {
+    background-color: #FFFFFF !important;
+    color: #0F172A !important;
+    font-size: 10pt;
+    overflow: visible !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .fs-card {
+    border-color: #CBD5E1 !important;
+    box-shadow: none !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  header,
+  nav {
+    position: static !important;
+    box-shadow: none !important;
+  }
+
+  main {
+    max-width: 100% !important;
+    padding: 0 !important;
+  }
+
+  a {
+    color: #0F172A !important;
+    text-decoration: none !important;
+  }
+}
+
+.print-only {
+  display: none;
+}

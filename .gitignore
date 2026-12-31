@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Production build output
+dist/
+
+# Vercel local files
+.vercel/
+
+# Environment variables
+.env*
+
+# OS / Editor noise
+.DS_Store
+Thumbs.db
