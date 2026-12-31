@@ -1,5 +1,7 @@
 # `fillings_to_story` — FileSure-Style Company Filings Story
 
+**Live Demo:** https://fillings-to-story.vercel.app/
+
 Turns a raw corporate filings JSON file into a calm, audit-ready, plain-English company story built for Indian Chartered Accountants, corporate lawyers, and business owners.
 
 In 60 seconds, a reader can see what the company did, how revenue and profit moved across Indian financial years (`Apr 1 – Mar 31`), which years or records have anomalies, and click any figure to trace it straight back to its exact source filing ID, original unit, date, and calculation rule.
